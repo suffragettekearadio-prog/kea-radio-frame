@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+min-height:100vh;
+background:linear-gradient(135deg,#111,#29221b,#080808);
+color:#e8d2a0;
+font-family:Georgia,serif;
+text-align:center;
+overflow:hidden;
+}
+.frame{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+border:3px double #a98a50;
+padding:25px;
+}
+.logo{
+font-size:35px;
+letter-spacing:3px;
+text-shadow:0 0 12px #c6a45c;
+}
+.line{
+width:70%;
+border-top:1px solid #b99b60;
+margin:18px auto;
+}
+.subtitle{
+font-size:21px;
+letter-spacing:2px;
+}
+.welcome{
+font-size:17px;
+color:#fff0d0;
+margin-top:25px;
+}
+.stars{
+font-size:20px;
+color:#d9bd7c;
+animation:shine 3s infinite alternate;
+}
+@keyframes shine{
+from{opacity:.45}
+to{opacity:1;text-shadow:0 0 15px #e8c878}
+}
+.footer{
+font-size:13px;
+margin-top:35px;
+color:#bca77e;
+}
+</style>
+</head>
+<body>
+<div class="frame">
+<div class="stars">✦ ✧ ✦ ✧ ✦</div>
+<div class="logo">KEA RADIO</div>
+<div class="logo">SUFFRAGETTE</div>
+<div class="line"></div>
+<div class="subtitle">Zëri i gruas në mikrofon</div>
+<div class="welcome">✧ Gëzuar Festat dhe Vitin e Ri ✧</div>
+<div class="stars">✦ ✧ ✦ ✧ ✦</div>
+<div class="footer">© Kea Radio Suffragette – Të gjitha të drejtat e rezervuara.</div>
+</div>
+</body>
+</html>
