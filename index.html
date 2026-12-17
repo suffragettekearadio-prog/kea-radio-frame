@@ -5,8 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KEA RADIO SUFFRAGETTE</title>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
 html, body {
   margin: 0;
   width: 100%;
@@ -15,45 +19,100 @@ html, body {
   color: #ead6c0;
   font-family: Georgia, serif;
 }
-header {
-  text-align: center;
-  padding: 22px 8px 16px;
-  border-bottom: 2px solid #a90028;
-  background: #090909;
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 15px;
 }
+
+.panel {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  padding: 30px 18px;
+  background: #101010;
+  border: 2px solid #a90028;
+  outline: 1px solid #9c7950;
+  outline-offset: 5px;
+  box-shadow: 0 0 25px #65001c;
+}
+
+.decor {
+  color: #c49b61;
+  font-size: 20px;
+  letter-spacing: 7px;
+  margin: 12px;
+}
+
 h1 {
-  margin: 0;
-  font-size: clamp(19px, 4vw, 29px);
+  font-size: clamp(21px, 4vw, 32px);
   letter-spacing: 2px;
   color: #ead6c0;
+  margin: 15px 0;
 }
-p { margin: 8px 0; }
-.slogan { color: #fff; font-size: 16px; }
-.holiday { color: #e8a9b5; font-size: 16px; }
-.decor {
-  color: #b20d32;
-  letter-spacing: 5px;
-  margin: 9px;
+
+.slogan {
+  color: white;
+  font-size: 18px;
 }
+
+.message {
+  color: #e8a9b5;
+  font-size: clamp(20px, 4vw, 27px);
+  line-height: 1.6;
+  margin: 25px auto;
+  max-width: 580px;
+  text-shadow: 0 0 10px #8c1735;
+}
+
+.holiday {
+  color: #e4c18e;
+  font-size: 19px;
+}
+
 footer {
-  text-align: center;
-  padding: 12px 5px;
-  color: #cbb49d;
-  font-size: 11px;
+  margin-top: 25px;
+  padding-top: 12px;
   border-top: 1px solid #a90028;
+  color: #cbb49d;
+  font-size: 12px;
 }
+
 </style>
 </head>
+
 <body>
-<header>
-  <div class="decor">✦ ✧ ✦ ✧ ✦</div>
-  <h1>KEA RADIO SUFFRAGETTE</h1>
-  <p class="slogan">Zëri i gruas në mikrofon</p>
-  <p class="holiday">✧ Gëzuar Festat dhe Vitin e Ri ✧</p>
-  <div class="decor">✦ ✧ ✦ ✧ ✦</div>
-</header>
+<div class="panel">
+
+<div class="decor">✦ ✧ ✦ ✧ ✦</div>
+
+<h1>KEA RADIO SUFFRAGETTE</h1>
+
+<p class="slogan">Zëri i gruas në mikrofon</p>
+
+<div class="decor">❦</div>
+
+<div class="message">
+STAFI I RADIOS<br>
+SUFFRAGETTE KEA<br>
+JU URON<br>
+GËZUAR FESTAT<br>
+E FUNDVITIT!
+</div>
+
+<p class="holiday">
+✧ Paqe, dashuri dhe shpresë në çdo familje ✧
+</p>
+
+<div class="decor">✦ ✧ ✦ ✧ ✦</div>
+
 <footer>
 © Kea Radio Suffragette – Të gjitha të drejtat e rezervuara.
 </footer>
+
+</div>
 </body>
 </html>
